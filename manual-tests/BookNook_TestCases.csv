@@ -1,0 +1,49 @@
+Test Case ID,Module,Test Scenario,Pre-conditions,Test Steps,Test Data,Expected Result,Actual Result,Status
+TC001,Registration,Valid User Registration,User not logged in,"1. Navigate to BookNook home page
+2. Click Register button
+3. Fill Name field
+4. Fill Email field
+5. Fill Password field
+6. Click Register button","Name: John Test
+Email: john.test@booknook.com
+Password: SecurePass123","1. Registration modal opens
+2. All fields accept input
+3. Success message appears: 'Registration successful'
+4. User can now login with email/password",TBD,Not Run
+TC002,Login,Valid User Login,User account exists and user is not logged in,"1. Navigate to BookNook home page
+2. Click Login button
+3. Enter valid email
+4. Enter valid password
+5. Click Login button","Email: testuser@booknook.com
+Password: Password123","1. Login modal opens
+2. Credentials are accepted
+3. Success message: 'Login successful'
+4. User name appears in header",TBD,Not Run
+TC003,Login,Invalid Credentials Login,User account exists,"1. Navigate to BookNook home page
+2. Click Login button
+3. Enter valid email
+4. Enter incorrect password
+5. Click Login button","Email: testuser@booknook.com
+Password: WrongPassword123","1. Login form accepts input
+2. Error message appears: 'Invalid credentials'
+3. User remains on login page
+4. User is not logged in",TBD,Not Run
+TC004,Browse Books,View Books List,Application is running and accessible,"1. Navigate to BookNook home page
+2. Wait for page to load
+3. Observe books section","N/A","1. Page loads successfully
+2. At least 5 books are displayed
+3. Each book shows: Title, Author, ISBN, Price
+4. Add to Cart button visible for each book",TBD,Not Run
+TC005,Cart & Checkout,Add Book to Cart and Checkout,User is logged in,"1. Navigate to home page (logged in)
+2. Click Add to Cart on first book
+3. Enter quantity (2)
+4. Click Add to Cart Submit
+5. Verify cart total
+6. Click Proceed to Checkout
+7. Verify order confirmation","Book: The Great Gatsby
+Quantity: 2
+Price per unit: $12.99","1. Add to Cart modal opens
+2. Quantity input accepts value
+3. Cart section displays with Order ID and Total ($25.98)
+4. Checkout button visible
+5. Confirmation page shows: Confirmation number (BOOKNOOK-#), Total Amount, Status: completed",TBD,Not Run
